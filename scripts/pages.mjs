@@ -1,6 +1,6 @@
 export const languages = ['en', 'es'];
 export const playablePages = ['balloon-hunters', 'dream-runner'];
-export const pageTypes = ['home', 'pawpal', 'seacurrent', 'privacy', 'play', ...playablePages];
+export const pageTypes = ['home', 'pawpal', 'seacurrent', 'bonktv', 'privacy', 'play', ...playablePages];
 
 export function pageUrl(lang, page = 'home') {
     if (page === 'home') return lang === 'es' ? '/es/index.html' : '/';

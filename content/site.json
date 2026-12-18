@@ -1,7 +1,7 @@
 {
   "en": {
     "title": "Oru Studio — Small worlds, big stories",
-    "description": "Meet the worlds of Oru Studio: care for Max in PawPal and discover SeaCurrent, our underwater project in development.",
+    "description": "Discover Oru Studio games. Care for Max in PawPal, explore the ocean in SeaCurrent and enter the ring in BonkTV: Knockout.",
     "skip": "Skip to content",
     "nav": [
       "Games",
@@ -13,12 +13,12 @@
       "Small worlds.",
       "Big stories."
     ],
-    "intro": "We create characterful worlds and companions worth getting to know. Discover PawPal, spend time with Max and take a first look at our next adventure: SeaCurrent.",
+    "intro": "Care for Max in PawPal, explore the ocean with Oxi in SeaCurrent or jump into the ring with Rookie in BonkTV: Knockout.",
     "explore": "Meet our games",
-    "heroNote": "Two worlds. One independent studio.",
+    "heroNote": "Three worlds. One independent studio.",
     "gamesLabel": "Our worlds",
     "gamesTitle": "Every world has a story.",
-    "gamesIntro": "A home for Max. An ocean for Oxi. Two projects with their own personalities, created by the same studio.",
+    "gamesIntro": "A home for Max. An ocean for Oxi. A floating ring for Rookie.",
     "development": "In development",
     "pawpalTag": "Virtual pet · Daily care · Minigames",
     "pawpalTitle": "A little care. A lot of Max.",
@@ -109,6 +109,14 @@
       "seacurrent": {
         "title": "SeaCurrent — Meet Oxi and discover its world | Oru Studio",
         "description": "Discover Oxi, SeaCurrent’s pufferfish. A first look at the concept art of our underwater game in development."
+      },
+      "bonktv": {
+        "title": "BonkTV: Knockout — Oru Studio",
+        "description": "Four contestants, one floating ring and padded staffs. Meet Rookie and his rivals and watch a round of BonkTV: Knockout.",
+        "tag": "Physics combat · Mobile",
+        "headline": "Stay out of the water!",
+        "copy": "Grab your padded staff and knock your rivals into the pool. The last one standing wins the round.",
+        "cta": "Enter the ring"
       }
     },
     "play": {
@@ -157,7 +165,7 @@
   },
   "es": {
     "title": "Oru Studio — Pequeños mundos, grandes historias",
-    "description": "Conoce los mundos de Oru Studio: cuida de Max en PawPal y descubre SeaCurrent, nuestro proyecto submarino en desarrollo.",
+    "description": "Descubre los juegos de Oru Studio. Cuida de Max en PawPal, explora el océano en SeaCurrent y salta al ring en BonkTV: Knockout.",
     "skip": "Saltar al contenido",
     "nav": [
       "Juegos",
@@ -169,12 +177,12 @@
       "Pequeños mundos.",
       "Grandes historias."
     ],
-    "intro": "Creamos mundos con personalidad y personajes que apetece conocer. Descubre PawPal, acompaña a Max y asómate a nuestra próxima aventura: SeaCurrent.",
+    "intro": "Cuida de Max en PawPal, explora el océano con Oxi en SeaCurrent o salta al ring con Rookie en BonkTV: Knockout.",
     "explore": "Conoce nuestros juegos",
-    "heroNote": "Dos mundos. Un estudio independiente.",
+    "heroNote": "Tres mundos. Un estudio independiente.",
     "gamesLabel": "Nuestros mundos",
     "gamesTitle": "Cada mundo, su propia historia.",
-    "gamesIntro": "Un hogar para Max. Un océano para Oxi. Dos proyectos con personalidad propia, creados desde el mismo estudio.",
+    "gamesIntro": "Un hogar para Max. Un océano para Oxi. Un ring flotante para Rookie.",
     "development": "En desarrollo",
     "pawpalTag": "Mascota virtual · Cuidados · Minijuegos",
     "pawpalTitle": "Un poco de cariño. Mucho Max.",
@@ -265,6 +273,14 @@
       "seacurrent": {
         "title": "SeaCurrent — Conoce a Oxi y su mundo | Oru Studio",
         "description": "Descubre a Oxi, el pez globo de SeaCurrent. Un primer vistazo al arte conceptual de nuestro juego submarino en desarrollo."
+      },
+      "bonktv": {
+        "title": "BonkTV: Knockout — Combate en el ring | Oru Studio",
+        "description": "Cuatro concursantes, un ring flotante y bastones acolchados. Conoce a Rookie y sus rivales y mira una partida de BonkTV: Knockout.",
+        "tag": "Combate físico · Móvil",
+        "headline": "¡Que no te tiren al agua!",
+        "copy": "Agarra el bastón y empuja a tus rivales a la piscina. El último en pie gana la ronda.",
+        "cta": "Entra al ring"
       }
     },
     "play": {

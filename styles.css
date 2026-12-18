@@ -64,7 +64,13 @@ nav a:hover, .text-link:hover { color: var(--accent); }
 .text-link { display: inline-flex; align-items: center; gap: 14px; min-height: 44px; margin-top: 18px; font-weight: 500; }
 .sea-card .game-art { order: 2; }
 .sea-card .game-art > img { object-position: center; }
-.catalogue-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; }
+.catalogue-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+@media (max-width: 1000px) {
+    .catalogue-grid { grid-template-columns: 1fr; max-width: 640px; margin-inline: auto; }
+}
+@media (min-width: 1001px) {
+    .catalogue-grid .game-copy .game-name { font-size: clamp(1.45rem,2.2vw,1.9rem); }
+}
 .catalogue-grid .game-card { display: flex; flex-direction: column; margin: 0; }
 .catalogue-grid .game-art { order: 0; }
 .catalogue-grid .game-art > img { height: auto; min-height: 0; aspect-ratio: 16/10; object-fit: cover; }
